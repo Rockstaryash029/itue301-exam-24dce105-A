@@ -1,0 +1,388 @@
+/* Login Page */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 20px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-card h1 {
+  text-align: center;
+  color: #2563eb;
+  font-size: 32px;
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.login-card > p {
+  text-align: center;
+  color: #64748b;
+}
+
+.form-group {
+  margin-top: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.login-card button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 13px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-card button:hover {
+  background: #1d4ed8;
+}
+
+.login-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+}
+
+/* Appointment Booking Page */
+
+.booking-container {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 40px 20px;
+}
+
+.booking-card {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.booking-card h1 {
+  color: #2563eb;
+  text-align: center;
+}
+
+.booking-card > p {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.booking-card .form-group {
+  margin-bottom: 20px;
+}
+
+.booking-card label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.booking-card input,
+.booking-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.fee-display {
+  background: #eff6ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.fee-display h2 {
+  color: #2563eb;
+}
+
+.booking-card button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.booking-card button:hover {
+  background: #1d4ed8;
+}
+
+.booking-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.success-message {
+  background: #dcfce7;
+  color: #166534;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+.error-message {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+/* My Appointments Page */
+
+.appointments-container {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 40px 20px;
+}
+
+.appointments-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.appointments-header h1 {
+  color: #2563eb;
+  font-size: 32px;
+}
+
+.appointments-header p {
+  color: #64748b;
+}
+
+.appointments-list {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 20px;
+}
+
+.appointment-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.appointment-card h2 {
+  color: #2563eb;
+  margin-top: 0;
+}
+
+.appointment-card p {
+  color: #475569;
+  margin: 12px 0;
+}
+
+.status {
+  font-weight: bold;
+  text-transform: capitalize;
+}
+
+.status.confirmed {
+  color: green;
+}
+
+.status.pending {
+  color: orange;
+}
+
+.status.cancelled {
+  color: red;
+}
+
+.status.completed {
+  color: blue;
+}
+
+.cancel-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-button:hover {
+  background: #b91c1c;
+}
+
+.empty-appointments {
+  text-align: center;
+  background: white;
+  padding: 40px;
+  max-width: 600px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.page-loading {
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* Doctor Dashboard */
+
+.doctor-dashboard {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 35px 20px;
+}
+
+.doctor-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.doctor-header h1 {
+  color: #2563eb;
+  font-size: 32px;
+}
+
+.doctor-header p {
+  color: #64748b;
+}
+
+.dashboard-summary {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(200px, 1fr)
+  );
+  gap: 20px;
+}
+
+.summary-card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.summary-card h3 {
+  color: #64748b;
+}
+
+.summary-card h2 {
+  color: #2563eb;
+  font-size: 30px;
+}
+
+.appointments-title {
+  max-width: 1000px;
+  margin: 40px auto 20px;
+}
+
+.doctor-appointments {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 20px;
+}
+
+.doctor-appointment-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.doctor-appointment-card h3 {
+  color: #2563eb;
+}
+
+.appointment-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.accept-button,
+.reject-button {
+  flex: 1;
+  padding: 11px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.accept-button {
+  background: #16a34a;
+}
+
+.reject-button {
+  background: #dc2626;
+}
+
+.accept-button:hover {
+  background: #15803d;
+}
+
+.reject-button:hover {
+  background: #b91c1c;
+}
